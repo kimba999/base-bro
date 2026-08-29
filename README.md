@@ -1,13 +1,6 @@
 # BAZA
 
-**BAZA** — приложение на Base: кошелёк, локальный «кликер» с энергией, вывод наград в **$BAZA** в сеть и недельные **check-in** стрики по контракту токена.
-
-## Контракт (Base Mainnet)
-
-- [BazaToken на Basescan](https://basescan.org/address/0x685cD8bBC7EDac563024D798f19D12fdb2A89887#code)
-
-## Репозиторий
-
+**BAZA**
 - [Исходный код на GitHub](https://github.com/skimbas/base-puzzle)
 
 ## Стек
