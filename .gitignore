@@ -3,9 +3,6 @@ node_modules/
 .turbo/
 .env
 .env.*
-!.env.example
-.DS_Store
-contract/cache/
 contract/out/
 contract/broadcast/
 cache_hardhat/
